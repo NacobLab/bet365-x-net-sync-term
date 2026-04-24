@@ -1,0 +1,5 @@
+node_modules/
+*.asm
+pseudocode.js
+script.deobfuscated.js
+string.txt

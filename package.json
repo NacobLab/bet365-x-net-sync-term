@@ -1,0 +1,17 @@
+{
+  "name": "bet365-vm-re",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "deobfuscate": "node deobfuscate.js script.js script.deobfuscated.js",
+    "disassemble": "node disassembler.js script.deobfuscated.js bytecode.asm",
+    "decompile": "node decompiler.js script.deobfuscated.js pseudocode.js",
+    "decrypt": "node decrypt-header.js"
+  },
+  "dependencies": {
+    "@babel/generator": "^7.29.1",
+    "@babel/parser": "^7.29.2",
+    "@babel/traverse": "^7.29.0",
+    "@babel/types": "^7.29.0"
+  }
+}
